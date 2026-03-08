@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akhmad - Senior Fullstack Developer</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .bg-pattern {
+            background-image: radial-gradient(circle at 1px 1px, #e5e7eb 1px, transparent 0);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 font-bold text-xl text-blue-600 tracking-tight">
+                    <i class="fas fa-code mr-2"></i>Akhmad.dev
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Tentang</a>
+                        <a href="#skills" class="hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Keahlian</a>
+                        <a href="#experience" class="hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Pengalaman</a>
+                        <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-blue-700 transition-colors shadow-md">Hubungi Saya</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-pattern">
+        <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="inline-flex items-center px-4 py-2 rounded-full border border-blue-200 bg-blue-50 text-blue-700 text-sm font-semibold mb-6">
+                    <span class="flex w-2 h-2 bg-blue-600 rounded-full mr-2 animate-pulse"></span>
+                    Tersedia untuk proyek baru
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-gray-900 mb-6">
+                    Membangun Solusi Digital <br class="hidden md:block" />
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Skala Penuh</span>
+                </h1>
+                <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-600">
+                    Halo, saya <strong>Akhmad</strong>. Seorang <em>Solo Fullstack Developer</em> dengan pengalaman lebih dari <strong>10 tahun</strong> merancang, membangun, dan memelihara aplikasi web yang tangguh dan skalabel dari hulu ke hilir.
+                </p>
+                <div class="mt-10 flex justify-center gap-4">
+                    <a href="#contact" class="px-8 py-4 border border-transparent text-base font-medium rounded-xl text-white bg-blue-600 hover:bg-blue-700 shadow-lg shadow-blue-600/30 transition-all hover:-translate-y-1">
+                        Mulai Diskusi
+                    </a>
+                    <a href="#projects" class="px-8 py-4 border border-gray-300 text-base font-medium rounded-xl text-gray-700 bg-white hover:bg-gray-50 shadow-sm transition-all hover:-translate-y-1">
+                        Lihat Portfolio
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900">Spesialisasi Teknis</h2>
+                <p class="mt-4 text-lg text-gray-600">Satu dekade meramu teknologi terbaik untuk berbagai kebutuhan bisnis.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Frontend -->
+                <div class="p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-xl transition-shadow">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 text-2xl mb-6">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Frontend Development</h3>
+                    <p class="text-gray-600 mb-6">Menciptakan antarmuka pengguna yang responsif, interaktif, dan berkinerja tinggi.</p>
+                    <ul class="space-y-3 text-sm text-gray-600 font-medium">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> React.js / Next.js / Vue.js</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> HTML5, CSS3, JavaScript (ES6+)</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Tailwind CSS, Bootstrap, SASS</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> UI/UX Implementation</li>
+                    </ul>
+                </div>
+
+                <!-- Backend -->
+                <div class="p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-xl transition-shadow">
+                    <div class="w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center text-indigo-600 text-2xl mb-6">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Backend Architecture</h3>
+                    <p class="text-gray-600 mb-6">Membangun arsitektur server yang aman, cepat, dan sanggup menangani trafik tinggi.</p>
+                    <ul class="space-y-3 text-sm text-gray-600 font-medium">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Node.js (Express, NestJS)</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> PHP (Laravel, WordPress Custom)</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> RESTful API & GraphQL</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> SQL (MySQL, PostgreSQL) & NoSQL</li>
+                    </ul>
+                </div>
+
+                <!-- DevOps & Tools -->
+                <div class="p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-xl transition-shadow">
+                    <div class="w-14 h-14 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 text-2xl mb-6">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">DevOps & Infrastruktur</h3>
+                    <p class="text-gray-600 mb-6">Mengotomatisasi deployment dan memelihara keandalan server secara mandiri.</p>
+                    <ul class="space-y-3 text-sm text-gray-600 font-medium">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Docker & Containerization</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> AWS, DigitalOcean, VPS Management</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> CI/CD Pipelines (GitHub Actions)</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Linux Server Administration</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10 Years Milestone Section -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">Satu Dekade Berinovasi di Dunia Kode</h2>
+                    <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+                        Perjalanan 10 tahun bukanlah waktu yang singkat. Berawal dari menulis kode prosedural sederhana hingga kini merancang sistem terdistribusi kompleks, saya telah mengalami evolusi teknologi web secara langsung.
+                    </p>
+                    <p class="text-gray-300 text-lg leading-relaxed mb-8">
+                        Sebagai <em>Solo Fullstack Developer</em>, saya terbiasa mengambil tanggung jawab penuh (end-to-end) pada sebuah proyek. Mulai dari menerjemahkan kebutuhan bisnis, merancang database, menyusun antarmuka, hingga meluncurkan aplikasi ke ranah produksi secara mandiri.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="border-l-4 border-blue-500 pl-4">
+                            <div class="text-4xl font-bold text-white mb-1">10+</div>
+                            <div class="text-sm text-gray-400">Tahun Pengalaman</div>
+                        </div>
+                        <div class="border-l-4 border-indigo-500 pl-4">
+                            <div class="text-4xl font-bold text-white mb-1">50+</div>
+                            <div class="text-sm text-gray-400">Proyek Terselesaikan</div>
+                        </div>
+                        <div class="border-l-4 border-purple-500 pl-4">
+                            <div class="text-4xl font-bold text-white mb-1">100%</div>
+                            <div class="text-sm text-gray-400">Komitmen Mandiri</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl transform rotate-3 opacity-50 blur-lg"></div>
+                    <div class="relative bg-gray-800 p-8 rounded-2xl border border-gray-700 shadow-2xl">
+                        <div class="flex items-center space-x-2 mb-4">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                        </div>
+                        <pre class="text-sm text-green-400 font-mono overflow-x-auto"><code>
+// Akhmad.js - Developer Profile
+const developer = {
+    name: "Akhmad",
+    role: "Solo Fullstack Developer",
+    experience_years: 10,
+    status: "Active",
+    philosophy: "Clean Code, Scalable Architecture.",
+    tech_stack: [
+        "React", "Vue", "Node.js", 
+        "Laravel", "Docker", "AWS"
+    ],
+    getJobDone: async (project) => {
+        await analyze(project);
+        await architecture(project);
+        await code(project);
+        return deploy(project);
+    }
+};
+
+developer.getJobDone(newProject);
+                        </code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Mari Berkolaborasi!</h2>
+            <p class="text-xl text-gray-600 mb-10">Punya ide besar atau butuh tenaga ahli untuk menyelesaikan masalah teknis yang rumit? Saya siap membantu mewujudkannya dari awal hingga akhir.</p>
+            <a href="mailto:hello@example.com" class="inline-flex items-center justify-center px-8 py-4 text-lg font-medium rounded-full text-white bg-gray-900 hover:bg-gray-800 transition-colors shadow-lg">
+                <i class="fas fa-envelope mr-3"></i> Hubungi Saya Sekarang
+            </a>
+            
+            <div class="mt-16 flex justify-center space-x-6">
+                <a href="#" class="text-gray-400 hover:text-gray-900 text-2xl transition-colors"><i class="fab fa-github"></i></a>
+                <a href="#" class="text-gray-400 hover:text-blue-600 text-2xl transition-colors"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="text-gray-400 hover:text-blue-400 text-2xl transition-colors"><i class="fab fa-twitter"></i></a>
+            </div>
+            
+            <p class="mt-8 text-gray-500 text-sm">
+                &copy; 2026 Akhmad. Dibangun dengan cinta dan kode di Rumah Penulis.
+            </p>
+        </div>
+    </section>
+
+</body>
+</html>
